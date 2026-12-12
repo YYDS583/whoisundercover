@@ -1,0 +1,31 @@
+{
+  "item": {
+    "id": "com.workbuddy.undercover",
+    "restype": "quick_app",
+    "name": "谁是卧底",
+    "description": "谁是卧底的腕上版：一台手环，一群人轮流翻牌。开局设置人数（4–12 人）和卧底、白板人数，从 1 号开始依次接过手环，点开自己的词看一眼再收好，牌面不会留在屏幕上，别人看不到；全部发完后进入投票，点得票最多的人，当场公布他的真实身份，并自动判定平民、卧底、白板哪方获胜。内置 359 组相近词（牛奶/豆浆、玫瑰/月季、珍珠奶茶/椰果奶茶…），每局随机抽取且不会连续重复。全程离线运行，不联网、不读权限、不收集任何数据。",
+    "preview": [
+      "media/preview_1.png",
+      "media/preview_2.png",
+      "media/preview_3.png",
+      "media/preview_4.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "YSB",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.4.0",
+      "file_name": "downloads/com.workbuddy.undercover_1.4.0.rpk",
+      "versionCode": 5
+    }
+  },
+  "ext": {}
+}
